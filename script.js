@@ -8,3 +8,4 @@ function changelabel() {
   } else {
     head.title = defaultTitle
   }
+}
