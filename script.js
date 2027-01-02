@@ -1,4 +1,4 @@
-const defaultTitle = "Tabbar labels"
+const defaultTitle = "Tabbar label"
 
 function changelabel() {
   let newLabel = prompt("What do you want to change the label to?")
